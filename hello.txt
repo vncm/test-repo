@@ -1,1 +1,2 @@
-Hello Git
+Hello git
+print("this is a test")
